@@ -1,13 +1,23 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/snow-night.webp">
-    <img src="assets/snow.webp" width="100%" alt="Whitesoak · 空银子与飘雪">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snow-silver-night.webp">
+    <img src="assets/snow-silver.webp" width="100%" alt="Whitesoak · 银蓝色的空银子与雪晶">
   </picture>
 </p>
 
 <p align="center">
-  你好，我是 <strong>Whitesoak</strong>，平时做嵌入式开发。<br>
-  我给自己写了两个 Windows 小工具，一个用来烧程序，一个用来看报文。没准你也用得上。
+  <strong>要是今天不再碰面，祝您早安、午安、晚安！</strong><br>
+  <sub>In case I don’t see you again today, good&nbsp;morning,&nbsp;good&nbsp;afternoon,&nbsp;and&nbsp;good&nbsp;night!</sub>
+</p>
+
+<p align="center">
+  这里是 <strong>Whitesoak</strong>，苦逼嵌软牛马一只。<br>
+  我会在这儿分享一些自己平时用得上的小工具。 希望大家喜欢！(＾▽＾)
+</p>
+
+<p align="center">
+  <sub>I’m Whitesoak, an overworked embedded software dev.</sub><br>
+  <sub>I’ll share a few tools I use myself. Hope you like them!</sub>
 </p>
 
 <p align="center">
