@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/parasol-night.webp">
-    <img src="assets/parasol.webp" width="100%" alt="Whitesoak · 空银子穿着蓝白旗袍，撑伞在雪中回眸">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/yukata-night.webp">
+    <img src="assets/yukata.webp" width="100%" alt="Whitesoak · 空银子身穿蓝白浴衣，在雪中侧身撑伞">
   </picture>
 </p>
 
@@ -48,3 +48,14 @@
 </h3>
 
 回放 ASC 和 BLF 日志，用 DBC 解码 CAN 报文，画出信号曲线。
+
+<h3>
+  <a href="https://github.com/Whitesoak/TingMo/releases/latest"><picture><source media="(min-width: 721px)" srcset="assets/download.svg"><img align="right" src="assets/download-small.svg" alt="下载最新版听墨"></picture></a>
+  <picture>
+    <source media="(min-width: 721px)" srcset="assets/caption.svg">
+    <img align="left" src="assets/caption-small.svg" alt="">
+  </picture>
+  听墨 TingMo &nbsp;<a href="https://github.com/Whitesoak/TingMo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/source-night.svg"><img src="assets/source.svg" alt="查看听墨源码"></picture></a>
+</h3>
+
+给视频和会议实时加字幕，还能把带时间戳的文字导出为 TXT 或 SRT。
