@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="54" viewBox="0 0 114 54">
+  <rect y="10" width="114" height="34" rx="7" fill="#25578e"/>
+  <path d="M20 19.8v9m-4-4 4 4 4-4m-10 4.5V33h12v-3.7" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/>
+  <text x="34" y="31.7" fill="white" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600">下载最新版</text>
+</svg>
