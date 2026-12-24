@@ -1,13 +1,16 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/snow-silver-night.webp">
-    <img src="assets/snow-silver.webp" width="100%" alt="Whitesoak · 银蓝色的空银子与雪晶">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/parasol-night.webp">
+    <img src="assets/parasol.webp" width="100%" alt="Whitesoak · 空银子穿着蓝白旗袍，撑伞在雪中回眸">
   </picture>
 </p>
 
 <p align="center">
-  <strong>要是今天不再碰面，祝您早安、午安、晚安！</strong><br>
-  <sub>In case I don’t see you again today, good&nbsp;morning,&nbsp;good&nbsp;afternoon,&nbsp;and&nbsp;good&nbsp;night!</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/greeting-night.svg">
+    <img src="assets/greeting.svg" width="80%" alt="祝您早安、午安、晚安！">
+  </picture><br>
+  <sub><em>Good morning, good afternoon, and good night!</em></sub>
 </p>
 
 <p align="center">
@@ -21,7 +24,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/snowflake.svg" width="100%" alt="">
+  <img src="assets/snowfall.svg" width="100%" alt="">
 </p>
 
 <h3>

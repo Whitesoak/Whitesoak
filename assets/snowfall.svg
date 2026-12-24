@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 32" width="900" height="32">
+  <defs>
+    <linearGradient id="rule" x1="0" x2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#86bee9" stop-opacity="0"/>
+      <stop offset=".44" stop-color="#86bee9"/>
+      <stop offset=".56" stop-color="#86bee9"/>
+      <stop offset="1" stop-color="#86bee9" stop-opacity="0"/>
+    </linearGradient>
+    <path id="arm" d="M0 0V-14M-4-11l4 4 4-4M-2.4-6 0-3.6 2.4-6"/>
+  </defs>
+  <path d="M0 16h403m94 0h403" stroke="url(#rule)" stroke-width="1.3"/>
+  <g fill="#87bbe8">
+    <circle cx="411" cy="16" r="1.8"/><circle cx="489" cy="16" r="1.8"/>
+    <path d="m424 11 1.5 3.5L429 16l-3.5 1.5L424 21l-1.5-3.5L419 16l3.5-1.5zm52 0 1.5 3.5L481 16l-3.5 1.5L476 21l-1.5-3.5L471 16l3.5-1.5z"/>
+  </g>
+  <g transform="translate(450 16)" fill="none" stroke="#6ca9df" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#arm"/><use href="#arm" transform="rotate(60)"/><use href="#arm" transform="rotate(120)"/>
+    <use href="#arm" transform="rotate(180)"/><use href="#arm" transform="rotate(240)"/><use href="#arm" transform="rotate(300)"/>
+  </g>
+</svg>
