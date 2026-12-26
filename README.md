@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/yukata-close-night.webp">
-    <img src="assets/yukata-close.webp" width="100%" alt="Whitesoak · 空银子身穿蓝白浴衣，在雪中侧身撑伞">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/yukata-gummy-night.webp">
+    <img src="assets/yukata-gummy.webp" width="100%" alt="Whitesoak · 空银子身穿蓝白浴衣，在雪中侧身撑伞">
   </picture>
 </p>
 
